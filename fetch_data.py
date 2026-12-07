@@ -25,11 +25,11 @@ assert (df.weight_on_advice >= 0).all()
 ids = {v: i+1 for i,v in enumerate(sorted(df.participant_id.unique()))}
 result = pd.DataFrame({'participant':df.participant_id.map(ids), 'topic':df.topic,
     'advice_is_correct':df.advice_is_correct.astype(int),
-    'moved_toward_advice':(df.weight_on_advice > 0).astype(int)})
+    'weight_on_advice':df.weight_on_advice})
 result = result.sort_values('participant',kind='stable').reset_index(drop=True)
 out = DATA / 'analysis_data.csv'
 if out.exists():
-    pd.testing.assert_frame_equal(pd.read_csv(out), result)
+    pd.testing.assert_frame_equal(pd.read_csv(out), result, check_exact=False)
     print('Existing analysis CSV matches all 2,828 projected source records.')
 else:
     result.to_csv(out,index=False)
