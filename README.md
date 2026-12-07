@@ -4,6 +4,8 @@ Foundations of Data Science, Fall 2026
 
 Group: Simran Bardhan, Daanvir Singh, Swastik Karwa
 
+Screencast: https://drive.google.com/drive/folders/1sKejrbm62nUw0PuNc9whk_guw5neI1lX
+
 ## Question
 
 Does correct rather than incorrect ChatGPT advice change the probability that a student moves toward the advice, after adjusting for question topic?
@@ -19,8 +21,8 @@ The causal interpretation holds only under the assumptions of the DAG; see the l
 
 ## Files
 
-- `FDS_Final_Project.ipynb`: executed notebook with the full analysis
-- `FDS_Final_Project.pdf`: PDF of the same run
+- `FDS_Final_Project.ipynb`: executed notebook with the full analysis, ending with the group member contributions (Section 10)
+- `FDS_Final_Project.pdf`: PDF write-up of the same run. Pages 1-19 are the report and page 20 has the screencast link
 - `data/analysis_data.csv`: 2,828 real responses (participant number, topic, advice correctness, weight on advice)
 - `fetch_data.py`: downloads the original study file and checks the analysis data against it
 - `requirements.txt`: pinned packages
